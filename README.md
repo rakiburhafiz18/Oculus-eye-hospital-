@@ -21,4 +21,4 @@ GitHub Pages publishes the static site from the main branch. Supabase supplies a
 - Logged-out administration: login visible, appointment data and admin menu hidden. Database table and column permissions and row-level policies inspected.
 - Inline script syntax, unique element IDs, and both external JavaScript files checked.
 - Keep hospital approval of public content, credentials, services, opening hours, statistics and photo/video permissions as a release-owner responsibility. A real authenticated browser acceptance test and final mobile-device acceptance test remain the hospital's sign-off steps.
-- Security advisory: leaked-password protection is disabled; this Supabase feature requires an eligible paid plan. See https://supabase.com/docs/guides/auth/password-security#password-strength-and-leaked-password-protection. No paid upgrade has been made.
+- Review authentication security settings and Supabase advisories regularly. Keep admin passwords unique and strong.
