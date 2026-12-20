@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /Oculus-eye-hospital-/admin.html
+Disallow: /Oculus-eye-hospital-/reception.html
+Disallow: /Oculus-eye-hospital-/staff-register.html
+Disallow: /Oculus-eye-hospital-/camp-partner.html
+Sitemap: https://rakiburhafiz18.github.io/Oculus-eye-hospital-/sitemap.xml
